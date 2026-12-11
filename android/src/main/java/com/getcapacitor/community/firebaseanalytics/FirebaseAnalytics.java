@@ -59,7 +59,7 @@ public class FirebaseAnalytics extends Plugin {
         return;
       }
 
-      if (!call.hasOption("userId")) {
+      if (call.getString("userId") == null) {
         call.reject("userId property is missing");
         return;
       }
@@ -85,12 +85,12 @@ public class FirebaseAnalytics extends Plugin {
         return;
       }
 
-      if (!call.hasOption("name")) {
+      if (call.getString("name") == null) {
         call.reject("name property is missing");
         return;
       }
 
-      if (!call.hasOption("value")) {
+      if (call.getString("value") == null) {
         call.reject("value property is missing");
         return;
       }
@@ -149,7 +149,7 @@ public class FirebaseAnalytics extends Plugin {
         return;
       }
 
-      if (!call.hasOption("screenName")) {
+      if (call.getString("screenName") == null) {
         call.reject("screenName property is missing");
         return;
       }
@@ -218,7 +218,7 @@ public class FirebaseAnalytics extends Plugin {
         return;
       }
 
-      if (!call.hasOption("name")) {
+      if (call.getString("name") == null) {
         call.reject("name property is missing");
         return;
       }
